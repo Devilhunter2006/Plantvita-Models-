@@ -6,7 +6,7 @@ from torchvision.models import ResNet18_Weights
 from PIL import Image
 
 MODEL_PATH = "Hibiscus.pth"
-FOLDER_PATH = "Healthy"  # Change folder here
+FOLDER_PATH = "Unhealthy"  # Change folder here
 
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
